@@ -78,14 +78,14 @@ L'architettura di Scribe è composta da diversi moduli che collaborano per rilev
 │  │ Profilo      │     │ Codice /      │  │
 │  │ utente       │     │ Editor        │  │
 │  └──────┬───────┘     └───────┬───────┘  │
-│         │                      │          │
-│         └──────────┬───────────┘          │
-│                    ▼                      │
-│             Symbol Detector               │
-│                    │                      │
-│                    ▼                      │
-│             Prompt Builder                │
-│                    │                      │
+│         │                     │          │
+│         └──────────┬──────────┘          │
+│                    ▼                     │
+│             Symbol Detector              │
+│                    │                     │
+│                    ▼                     │
+│             Prompt Builder               │
+│                    │                     │
 └────────────────────┼─────────────────────┘
                      │
                      ▼
